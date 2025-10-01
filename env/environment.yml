@@ -1,0 +1,32 @@
+name: schoolbusrouting
+channels:
+  - gurobi
+  - conda-forge
+dependencies:
+  - python=3.12
+  - gurobi=11.0.3
+  - pyomo=6.7.3
+  - numpy=1.26
+  - pandas=2.2
+  - matplotlib-base=3.8
+  - seaborn=0.13
+  - scikit-learn=1.5
+  - scipy=1.13
+  - statsmodels=0.14
+  - geopandas=0.14
+  - folium=0.17
+  - rasterio=1.3
+  - fiona=1.9
+  - shapely=2.0
+  - pyproj=3.6
+  - geopy=2.4
+  - jupyter=1.0
+  - jupyterlab=4.2
+  - notebook=7.2
+  - pip
+  - pip:
+      - ortools==9.10.4067
+      - osmnx==1.9.3
+      - keplergl==0.3.2
+      - openrouteservice==2.3.3
+      - k-means-constrained==0.7.3

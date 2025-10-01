@@ -1,0 +1,176 @@
+,gps_coordinates,lat,lon,Route/Stop,stop name,ID
+0,"(43.6868839, -72.2733339)",43.6868839,-72.2733339,"Bus Route H-9/Stop 0/ 2 Gile Drive, Hanover, NH, USA","2 Gile Drive, Hanover, NH, USA",stop 1
+1,"(43.6876436, -72.2726247)",43.6876436,-72.2726247,"Bus Route H-9/Stop 1/ 11 Gile Drive, Hanover, NH, USA","11 Gile Drive, Hanover, NH, USA",stop 2
+2,"(43.6882179, -72.27123329999999)",43.6882179,-72.27123329999999,"Bus Route H-9/Stop 2/ Granite Lane, Hanover, NH, USA","Granite Lane, Hanover, NH, USA",stop 3
+3,"(43.6884997, -72.2716425)",43.6884997,-72.2716425,"Bus Route H-9/Stop 3/ White Pine Oval, Hanover, NH, USA","White Pine Oval, Hanover, NH, USA",stop 4
+4,"(43.70787809999999, -72.2884918)",43.70787809999999,-72.2884918,"Bus Route H-9/Stop 4/ Maynard Street & North Main Street, Hanover, NH, USA","Maynard Street & North Main Street, Hanover, NH, USA",stop 5
+5,"(43.7108923, -72.2851924)",43.7108923,-72.2851924,"Bus Route H-9/Stop 5/ 25 Rope Ferry Road, Hanover, NH, USA","25 Rope Ferry Road, Hanover, NH, USA",stop 6
+6,"(43.7091305, -72.2910833)",43.7091305,-72.2910833,"Bus Route H-9/Stop 6/ Occom Ridge & Clement Road, Hanover, NH, USA","Occom Ridge & Clement Road, Hanover, NH, USA",stop 7
+7,"(43.70850799999999, -72.2889277)",43.70850799999999,-72.2889277,"Bus Route H-9/Stop 7/ 3 Clement Road, Hanover, NH, USA","3 Clement Road, Hanover, NH, USA",stop 8
+8,"(43.69827, -72.29149)",43.69827,-72.29149,"Bus Route H-9/Stop 8/ School Street & Ripley Road, Hanover, NH, USA","School Street & Ripley Road, Hanover, NH, USA",stop 9
+9,"(43.6995543, -72.2896445)",43.6995543,-72.2896445,"Bus Route H-9/Stop 9/ Dorrance Pl & South Main Street, Hanover, NH, USA","Dorrance Pl & South Main Street, Hanover, NH, USA",stop 10
+10,"(43.6989353, -72.283151)",43.6989353,-72.283151,"Bus Route H-9/Stop 10/ Hanover High School, Hanover, NH, USA","Hanover High School, Hanover, NH, USA",stop 11
+11,"(43.72008049999999, -72.2662367)",43.72008049999999,-72.2662367,"Bus Route H-9/Stop 11/ Ray School, Hanover, NH, USA","Ray School, Hanover, NH, USA",stop 12
+12,"(43.7231345, -72.26955740000001)",43.7231345,-72.26955740000001,"Bus Route H-9/Stop 12/ Richmond Middle School, Hanover, NH, USA","Richmond Middle School, Hanover, NH, USA",stop 13
+13,"(43.6967133, -72.28985229999999)",43.6967133,-72.2898523,"Bus Route H-5/Stop 0/ Huntley Road/ Route 10, Hanover, NH, USA","Huntley Road/ Route 10, Hanover, NH, USA",stop 14
+14,"(43.692082, -72.2961409)",43.692082,-72.2961409,"Bus Route H-5/Stop 1/ Hunter Lane/ Spenser Road, Hanover, NH, USA","Hunter Lane/ Spenser Road, Hanover, NH, USA",stop 15
+15,"(43.6911315, -72.2967512)",43.6911315,-72.2967512,"Bus Route H-5/Stop 2/ 2 Hunter Lane, Hanover, NH, USA","2 Hunter Lane, Hanover, NH, USA",stop 16
+16,"(43.690928, -72.2940702)",43.690928,-72.2940702,"Bus Route H-5/Stop 3/ 7 Weyth, Hanover, NH, USA","7 Weyth, Hanover, NH, USA",stop 17
+17,"(43.689502, -72.28981)",43.689502,-72.28981,"Bus Route H-5/Stop 4/ Claflin Circle & Dunster, Hanover, NH, USA","Claflin Circle & Dunster, Hanover, NH, USA",stop 18
+18,"(43.6915268, -72.2908302)",43.6915268,-72.2908302,"Bus Route H-5/Stop 5/ 1 Mourlyn Road, Hanover, NH, USA","1 Mourlyn Road, Hanover, NH, USA",stop 19
+19,"(43.6927109, -72.2877309)",43.6927109,-72.2877309,"Bus Route H-5/Stop 6/ Dayton & Brook, Hanover, NH, USA","Dayton & Brook, Hanover, NH, USA",stop 20
+20,"(43.694243, -72.2856659)",43.694243,-72.2856659,"Bus Route H-5/Stop 7/ Dayton, Barrett & Michell, Hanover, NH, USA","Dayton, Barrett & Michell, Hanover, NH, USA",stop 21
+21,"(43.69370600000001, -72.2895889)",43.693706,-72.2895889,"Bus Route H-5/Stop 8/ Brook road @ Granger, Hanover, NH, USA","Brook road @ Granger, Hanover, NH, USA",stop 22
+22,"(43.6941405, -72.2887925)",43.6941405,-72.2887925,"Bus Route H-5/Stop 9/ 2 Granger, Hanover, NH, USA","2 Granger, Hanover, NH, USA",stop 23
+23,"(43.695133, -72.2890769)",43.695133,-72.2890769,"Bus Route H-5/Stop 10/ 7 Granger, Hanover, NH, USA","7 Granger, Hanover, NH, USA",stop 24
+24,"(43.6964624, -72.2879306)",43.6964624,-72.2879306,"Bus Route H-5/Stop 11/ 10 Buell, Hanover, NH, USA","10 Buell, Hanover, NH, USA",stop 25
+25,"(43.7026373, -72.2910632)",43.7026373,-72.2910632,"Bus Route H-5/Stop 13/ St. Thomas Church, Hanover, NH, USA","St. Thomas Church, Hanover, NH, USA",stop 26
+26,"(43.7022451, -72.2895526)",43.7022451,-72.2895526,"Bus Route H-5/Stop 14/ 3 weatherbury, Hanover, NH, USA","3 weatherbury, Hanover, NH, USA",stop 27
+27,"(43.6994409, -72.2976042)",43.6994409,-72.2976042,"Bus Route H-5/Stop 15/ 1 River Ridge, Hanover, NH, USA","1 River Ridge, Hanover, NH, USA",stop 28
+28,"(43.7001644, -72.2964634)",43.7001644,-72.2964634,"Bus Route H-5/Stop 16/ Read Road @ Maple, Hanover, NH, USA","Read Road @ Maple, Hanover, NH, USA",stop 29
+29,"(43.7001877, -72.29552439999999)",43.7001877,-72.2955244,"Bus Route H-5/Stop 17/ Maple & Sargent, Hanover, NH, USA","Maple & Sargent, Hanover, NH, USA",stop 30
+30,"(43.7001998, -72.2936629)",43.7001998,-72.2936629,"Bus Route H-5/Stop 18/ Maple & Prospect, Hanover, NH, USA","Maple & Prospect, Hanover, NH, USA",stop 31
+31,"(43.6769838, -72.2348092)",43.6769838,-72.2348092,"Bus Route H-6/Stop 0/ 40 Great Hollow, Hanover, NH, USA","40 Great Hollow, Hanover, NH, USA",stop 32
+32,"(43.6819321, -72.2251667)",43.6819321,-72.2251667,"Bus Route H-6/Stop 1/ 43 Stevens Road, Hanover, NH, USA","43 Stevens Road, Hanover, NH, USA",stop 33
+33,"(43.6762601, -72.22441060000001)",43.6762601,-72.2244106,"Bus Route H-6/Stop 2/ 65 Stevens Toad, Hanover, NH, USA","65 Stevens Toad, Hanover, NH, USA",stop 34
+34,"(43.6876852, -72.2260707)",43.6876852,-72.2260707,"Bus Route H-6/Stop 3/ 18 Stevens Road, Hanover, NH, USA","18 Stevens Road, Hanover, NH, USA",stop 35
+35,"(43.66404910000001, -72.2423231)",43.6640491,-72.2423231,"Bus Route H-6/Stop 4/ stop sign at etna road, Hanover, NH, USA","stop sign at etna road, Hanover, NH, USA",stop 36
+36,"(43.6882169, -72.233076)",43.6882169,-72.233076,"Bus Route H-6/Stop 5/ greensboro @ etna road, Hanover, NH, USA","greensboro @ etna road, Hanover, NH, USA",stop 37
+37,"(43.6889104, -72.2343222)",43.6889104,-72.2343222,"Bus Route H-6/Stop 6/ 86 greensboro road, Hanover, NH, USA","86 greensboro road, Hanover, NH, USA",stop 38
+38,"(43.6903071, -72.25360479999999)",43.6903071,-72.2536048,"Bus Route H-6/Stop 7/ greensboro @ hollenbeck, Hanover, NH, USA","greensboro @ hollenbeck, Hanover, NH, USA",stop 39
+39,"(43.6889976, -72.234599)",43.6889976,-72.234599,"Bus Route H-6/Stop 8/ 70 greensboro road, Hanover, NH, USA","70 greensboro road, Hanover, NH, USA",stop 40
+40,"(43.6906839, -72.2573816)",43.6906839,-72.2573816,"Bus Route H-6/Stop 9/ 60 greensboro road, Hanover, NH, USA","60 greensboro road, Hanover, NH, USA",stop 41
+41,"(43.6906372, -72.2585967)",43.6906372,-72.2585967,"Bus Route H-6/Stop 10/ silient brook drive & greensboro road, Hanover, NH, USA","silient brook drive & greensboro road, Hanover, NH, USA",stop 42
+42,"(43.69333590000001, -72.260105)",43.6933359,-72.260105,"Bus Route H-6/Stop 11/ velvet rocks, Hanover, NH, USA","velvet rocks, Hanover, NH, USA",stop 43
+43,"(43.6908865, -72.26281709999999)",43.6908865,-72.2628171,"Bus Route H-6/Stop 12/ 27 greensboro road, Hanover, NH, USA","27 greensboro road, Hanover, NH, USA",stop 44
+44,"(43.691650, -72.2640210)",43.69165,-72.264021,"Bus Route H-6/Stop 13/ martin lane and greensboro road, Hanover, NH, USA","martin lane and greensboro road, Hanover, NH, USA",stop 45
+45,"(43.691716, -72.266656)",43.691716,-72.266656,"Bus Route H-6/Stop 14/ gibson road & greensboro, Hanover, NH, USA","gibson road & greensboro, Hanover, NH, USA",stop 46
+46,"(43.7360234, -72.2525793)",43.7360234,-72.2525793,"Bus Route H-3/Stop 0/ 91 Lyme Road, Hanover, NH, USA","91 Lyme Road, Hanover, NH, USA",stop 47
+47,"(43.7415855, -72.23845279999999)",43.7415855,-72.2384528,"Bus Route H-3/Stop 1/ Lyme Road & Pinneo Hill Road, Hanover, NH, USA","Lyme Road & Pinneo Hill Road, Hanover, NH, USA",stop 48
+48,"(43.741971, -72.2371497)",43.741971,-72.2371497,"Bus Route H-3/Stop 2/ 119 Lyme Road, Hanover, NH, USA","119 Lyme Road, Hanover, NH, USA",stop 49
+49,"(43.7494986, -72.22089509999999)",43.7494986,-72.2208951,"Bus Route H-3/Stop 3/ 139 Lyme Road, Hanover, NH, USA","139 Lyme Road, Hanover, NH, USA",stop 50
+50,"(43.7440868, -72.2274797)",43.7440868,-72.2274797,"Bus Route H-3/Stop 4/ 16 Carriage Lane, Hanover, NH, USA","16 Carriage Lane, Hanover, NH, USA",stop 51
+51,"(43.7446937, -72.2265104)",43.7446937,-72.2265104,"Bus Route H-3/Stop 5/ 23 Carriage Lane, Hanover, NH, USA","23 Carriage Lane, Hanover, NH, USA",stop 52
+52,"(43.7422816, -72.2289998)",43.7422816,-72.2289998,"Bus Route H-3/Stop 6/ 35 Carriage Lane, Hanover, NH, USA","35 Carriage Lane, Hanover, NH, USA",stop 53
+53,"(43.7410628, -72.2315869)",43.7410628,-72.2315869,"Bus Route H-3/Stop 7/ 3 Lindy Lane, Hanover, NH, USA","3 Lindy Lane, Hanover, NH, USA",stop 54
+54,"(43.739106, -72.2303199)",43.739106,-72.2303199,"Bus Route H-3/Stop 8/ Longwood Road & Pinneo Hill Road, Hanover, NH, USA","Longwood Road & Pinneo Hill Road, Hanover, NH, USA",stop 55
+55,"(43.7476099, -72.220174)",43.7476099,-72.220174,"Bus Route H-3/Stop 9/ Carriage Lane & Orchard Hill Road, Hanover, NH, USA","Carriage Lane & Orchard Hill Road, Hanover, NH, USA",stop 56
+56,"(43.7489477, -72.21689150000002)",43.7489477,-72.2168915,"Bus Route H-3/Stop 10/ 2 Carriage Lane, Hanover, NH, USA","2 Carriage Lane, Hanover, NH, USA",stop 57
+57,"(43.7555829, -72.20721640000001)",43.7555829,-72.2072164,"Bus Route H-3/Stop 11/ Goodfwllow road & Route 10, Hanover, NH, USA","Goodfwllow road & Route 10, Hanover, NH, USA",stop 58
+58,"(43.7570699, -72.2055541)",43.7570699,-72.2055541,"Bus Route H-3/Stop 12/ 165 Lyme Road, Hanover, NH, USA","165 Lyme Road, Hanover, NH, USA",stop 59
+59,"(43.75595329999999, -72.1978551)",43.7559533,-72.1978551,"Bus Route H-3/Stop 13/ Montview Drive, Hanover, NH, USA","Montview Drive, Hanover, NH, USA",stop 60
+60,"(43.76126439999999, -72.20066849999999)",43.7612644,-72.2006685,"Bus Route H-3/Stop 14/ 171 Lyme Road, Hanover, NH, USA","171 Lyme Road, Hanover, NH, USA",stop 61
+61,"(43.7612817, -72.1974791)",43.7612817,-72.1974791,"Bus Route H-3/Stop 15/ 3 Emily Lane, Hanover, NH, USA","3 Emily Lane, Hanover, NH, USA",stop 62
+62,"(43.74906379999999, -72.2249834)",43.7490638,-72.2249834,"Bus Route H-3/Stop 16/ 3 River Road, Hanover, NH, USA","3 River Road, Hanover, NH, USA",stop 63
+63,"(43.7546163, -72.221852)",43.7546163,-72.221852,"Bus Route H-3/Stop 17/ Purling Brooks Drive, Hanover, NH, USA","Purling Brooks Drive, Hanover, NH, USA",stop 64
+64,"(43.7621888, -72.2123367)",43.7621888,-72.2123367,"Bus Route H-3/Stop 18/ Grant Road, Hanover, NH, USA","Grant Road, Hanover, NH, USA",stop 65
+65,"(43.7218603, -72.2728101)",43.7218603,-72.2728101,"Bus Route H-3/Stop 20/ Fletcher Circle, Hanover, NH, USA","Fletcher Circle, Hanover, NH, USA",stop 66
+66,"(43.72479879999999, -72.1947822)",43.7247988,-72.1947822,"Bus Route H-4/Stop 0/ Parade Ground, Hanover, NH, USA","Parade Ground, Hanover, NH, USA",stop 67
+67,"(43.7133975, -72.2019395)",43.7133975,-72.2019395,"Bus Route H-4/Stop 1/ 370 Hanover Center Road, Hanover, NH, USA","370 Hanover Center Road, Hanover, NH, USA",stop 68
+68,"(43.7197565, -72.1987522)",43.7197565,-72.1987522,"Bus Route H-4/Stop 2/ 365 Hanover Center Road, Hanover, NH, USA","365 Hanover Center Road, Hanover, NH, USA",stop 69
+69,"(43.7185125, -72.2019656)",43.7185125,-72.2019656,"Bus Route H-4/Stop 3/ Lord's Hill Road, Hanover, NH, USA","Lord's Hill Road, Hanover, NH, USA",stop 70
+70,"(43.717787, -72.1998954)",43.717787,-72.1998954,"Bus Route H-4/Stop 4/ 342 Hanover Center Road, Hanover, NH, USA","342 Hanover Center Road, Hanover, NH, USA",stop 71
+71,"(43.7089445, -72.2066229)",43.7089445,-72.2066229,"Bus Route H-4/Stop 5/ 266 Hanover Center Road, Hanover, NH, USA","266 Hanover Center Road, Hanover, NH, USA",stop 72
+72,"(43.6946969, -72.2241385)",43.6946969,-72.2241385,"Bus Route H-4/Stop 6/ 125 Trescott Road, Hanover, NH, USA","125 Trescott Road, Hanover, NH, USA",stop 73
+73,"(43.6947913, -72.2241854)",43.6947913,-72.2241854,"Bus Route H-4/Stop 7/ 119 Trescott Road, Hanover, NH, USA","119 Trescott Road, Hanover, NH, USA",stop 74
+74,"(43.694871, -72.224037)",43.694871,-72.224037,"Bus Route H-4/Stop 8/ Trescott Road/Quail Road, Hanover, NH, USA","Trescott Road/Quail Road, Hanover, NH, USA",stop 75
+75,"(43.709919, -72.2347336)",43.709919,-72.2347336,"Bus Route H-4/Stop 9/ Woodcock/Trescott Road, Hanover, NH, USA","Woodcock/Trescott Road, Hanover, NH, USA",stop 76
+76,"(43.7028641, -72.21934089999999)",43.7028641,-72.2193409,"Bus Route H-4/Stop 10/ Partridge Road, Hanover, NH, USA","Partridge Road, Hanover, NH, USA",stop 77
+77,"(43.7043886, -72.22948199999999)",43.7043886,-72.229482,"Bus Route H-4/Stop 11/ 73 Trescott Road, Hanover, NH, USA","73 Trescott Road, Hanover, NH, USA",stop 78
+78,"(43.7059775, -72.233715)",43.7059775,-72.233715,"Bus Route H-4/Stop 12/ 67 Trescott Road, Hanover, NH, USA","67 Trescott Road, Hanover, NH, USA",stop 79
+79,"(43.7081381, -72.2320507)",43.7081381,-72.2320507,"Bus Route H-4/Stop 13/ 61 Trescott Road, Hanover, NH, USA","61 Trescott Road, Hanover, NH, USA",stop 80
+80,"(43.7097439, -72.2345435)",43.7097439,-72.2345435,"Bus Route H-4/Stop 14/ 55 Trescott Road, Hanover, NH, USA","55 Trescott Road, Hanover, NH, USA",stop 81
+81,"(43.7067919, -72.24536599999999)",43.7067919,-72.245366,"Bus Route H-4/Stop 15/ 24 Trescott Road, Hanover, NH, USA","24 Trescott Road, Hanover, NH, USA",stop 82
+82,"(43.7175820, -72.2529908)",43.717582,-72.2529908,"Bus Route H-4/Stop 16/ Mailboxes at Camp Brook Common, Hanover, NH, USA","Mailboxes at Camp Brook Common, Hanover, NH, USA",stop 83
+83,"(43.7147477, -72.2541845)",43.7147477,-72.2541845,"Bus Route H-4/Stop 17/ Grasse & MacDonald, Hanover, NH, USA","Grasse & MacDonald, Hanover, NH, USA",stop 84
+84,"(43.71257079999999, -72.2609236)",43.7125708,-72.2609236,"Bus Route H-4/Stop 18/ Balch Hill, Hanover, NH, USA","Balch Hill, Hanover, NH, USA",stop 85
+85,"(43.7075924, -72.28125340000001)",43.7075924,-72.2812534,"Bus Route H-4/Stop 20/ Parkway/North Balch, Hanover, NH, USA","Parkway/North Balch, Hanover, NH, USA",stop 86
+86,"(43.75958989999999, -72.1631345)",43.7595899,-72.1631345,"Bus Route H-8/Stop 0/ Dairy Lane, Hanover, NH, USA","Dairy Lane, Hanover, NH, USA",stop 87
+87,"(43.7581812, -72.1777085)",43.7581812,-72.1777085,"Bus Route H-8/Stop 1/ 22 Rennie Road, Hanover, NH, USA","22 Rennie Road, Hanover, NH, USA",stop 88
+88,"(43.7595541, -72.1786546)",43.7595541,-72.1786546,"Bus Route H-8/Stop 2/ 26 Rennie Road, Hanover, NH, USA","26 Rennie Road, Hanover, NH, USA",stop 89
+89,"(43.7610976, -72.1812161)",43.7610976,-72.1812161,"Bus Route H-8/Stop 3/ 30 Rennie Road, Hanover, NH, USA","30 Rennie Road, Hanover, NH, USA",stop 90
+90,"(43.7652796, -72.1824132)",43.7652796,-72.1824132,"Bus Route H-8/Stop 4/ Fern Lane & Rennie Road, Hanover, NH, USA","Fern Lane & Rennie Road, Hanover, NH, USA",stop 91
+91,"(43.7664617, -72.19413)",43.7664617,-72.19413,"Bus Route H-8/Stop 5/ 194 Lyme Road, Hanover, NH, USA","194 Lyme Road, Hanover, NH, USA",stop 92
+92,"(43.7646252, -72.19235359999999)",43.7646252,-72.1923536,"Bus Route H-8/Stop 6/ Mulherrin Farm Road & Pingree Road, Hanover, NH, USA","Mulherrin Farm Road & Pingree Road, Hanover, NH, USA",stop 93
+93,"(43.7636653, -72.1915454)",43.7636653,-72.1915454,"Bus Route H-8/Stop 7/ 7 Mulherrin Farm Road, Hanover, NH, USA","7 Mulherrin Farm Road, Hanover, NH, USA",stop 94
+94,"(43.759486, -72.19190139999999)",43.759486,-72.1919014,"Bus Route H-8/Stop 8/ 18 Mulherrin Farm Road, Hanover, NH, USA","18 Mulherrin Farm Road, Hanover, NH, USA",stop 95
+95,"(43.7616191, -72.1879495)",43.7616191,-72.1879495,"Bus Route H-8/Stop 9/ 29 Mulherrin Farm Road, Hanover, NH, USA","29 Mulherrin Farm Road, Hanover, NH, USA",stop 96
+96,"(43.7669995, -72.1933892)",43.7669995,-72.1933892,"Bus Route H-8/Stop 10/ 190 Lyme Road, Hanover, NH, USA","190 Lyme Road, Hanover, NH, USA",stop 97
+97,"(43.7545567, -72.20795269999999)",43.7545567,-72.2079527,"Bus Route H-8/Stop 11/ 160 Lyme Road, Hanover, NH, USA","160 Lyme Road, Hanover, NH, USA",stop 98
+98,"(43.7556385, -72.2072338)",43.7556385,-72.2072338,"Bus Route H-8/Stop 12/ 1 Pipers Lane, Hanover, NH, USA","1 Pipers Lane, Hanover, NH, USA",stop 99
+99,"(43.7567483, -72.2101066)",43.7567483,-72.2101066,"Bus Route H-8/Stop 13/ 1 Heather Lane, Hanover, NH, USA","1 Heather Lane, Hanover, NH, USA",stop 100
+100,"(43.7584976, -72.2104599)",43.7584976,-72.2104599,"Bus Route H-8/Stop 14/ Heather Lane & Peters Lane, Hanover, NH, USA","Heather Lane & Peters Lane, Hanover, NH, USA",stop 101
+101,"(43.75309439999999, -72.2108178)",43.7530944,-72.2108178,"Bus Route H-8/Stop 15/ 158 Lyme Road, Hanover, NH, USA","158 Lyme Road, Hanover, NH, USA",stop 102
+102,"(43.7526209, -72.2102349)",43.7526209,-72.2102349,"Bus Route H-8/Stop 16/ 156 Lyme Road, Hanover, NH, USA","156 Lyme Road, Hanover, NH, USA",stop 103
+103,"(43.7478176, -72.228917)",43.7478176,-72.228917,"Bus Route H-8/Stop 17/ 126 Lyme Road, Hanover, NH, USA","126 Lyme Road, Hanover, NH, USA",stop 104
+104,"(43.70883569999999, -72.2806798)",43.7088357,-72.2806798,"Bus Route H-8/Stop 19/ Lyme Road & Ivy Pointe, Hanover, NH, USA","Lyme Road & Ivy Pointe, Hanover, NH, USA",stop 105
+105,"(43.7304332, -72.1727788)",43.7304332,-72.1727788,"Bus Route H-1/Stop 0/ 116 three mile road, Hanover, NH, USA","116 three mile road, Hanover, NH, USA",stop 106
+106,"(43.737887, -72.1597209)",43.737887,-72.1597209,"Bus Route H-1/Stop 1/ three mile road & Ferson road, Hanover, NH, USA","three mile road & Ferson road, Hanover, NH, USA",stop 107
+107,"(43.7396478, -72.16131250000001)",43.7396478,-72.1613125,"Bus Route H-1/Stop 2/ 46 Ferson road, Hanover, NH, USA","46 Ferson road, Hanover, NH, USA",stop 108
+108,"(43.7461113, -72.1776474)",43.7461113,-72.1776474,"Bus Route H-1/Stop 3/ 566 Hanover center Rd, Hanover, NH, USA","566 Hanover center Rd, Hanover, NH, USA",stop 109
+109,"(43.741962, -72.182256)",43.741962,-72.182256,"Bus Route H-1/Stop 4/ 522 Hanover center Rd, Hanover, NH, USA","522 Hanover center Rd, Hanover, NH, USA",stop 110
+110,"(43.741962, -72.182256)",43.741962,-72.182256,"Bus Route H-1/Stop 5/ Goodfellow & Hanover center Rd, Hanover, NH, USA","Goodfellow & Hanover center Rd, Hanover, NH, USA",stop 111
+111,"(43.7451365, -72.17959669999999)",43.7451365,-72.1795967,"Bus Route H-1/Stop 6/ 489 Hanover center Road, Hanover, NH, USA","489 Hanover center Road, Hanover, NH, USA",stop 112
+112,"(43.7361154, -72.18695029999999)",43.7361154,-72.1869503,"Bus Route H-1/Stop 7/ 471 Hanover center Road, Hanover, NH, USA","471 Hanover center Road, Hanover, NH, USA",stop 113
+113,"(43.732544, -72.190184)",43.732544,-72.190184,"Bus Route H-1/Stop 8/ Hanover center Road & Hayfield Road, Hanover, NH, USA","Hanover center Road & Hayfield Road, Hanover, NH, USA",stop 114
+114,"(43.7321822, -72.19379289999999)",43.7321822,-72.1937929,"Bus Route H-1/Stop 9/ 391 Dogford Road, Hanover, NH, USA","391 Dogford Road, Hanover, NH, USA",stop 115
+115,"(43.73145479999999, -72.19156)",43.7314548,-72.19156,"Bus Route H-1/Stop 10/ 388 Dogford Road, Hanover, NH, USA","388 Dogford Road, Hanover, NH, USA",stop 116
+116,"(43.7310989, -72.1915516)",43.7310989,-72.1915516,"Bus Route H-1/Stop 11/ 379 Dogford Road, Hanover, NH, USA","379 Dogford Road, Hanover, NH, USA",stop 117
+117,"(43.72636989999999, -72.221874)",43.7263699,-72.221874,"Bus Route H-1/Stop 12/ Woodsend road, Hanover, NH, USA","Woodsend road, Hanover, NH, USA",stop 118
+118,"(43.729347, -72.2182457)",43.729347,-72.2182457,"Bus Route H-1/Stop 13/ 203 Dogford Road, Hanover, NH, USA","203 Dogford Road, Hanover, NH, USA",stop 119
+119,"(43.7259405, -72.2181451)",43.7259405,-72.2181451,"Bus Route H-1/Stop 14/ 195 Dogford Road, Hanover, NH, USA","195 Dogford Road, Hanover, NH, USA",stop 120
+120,"(43.735456, -72.214852)",43.735456,-72.214852,"Bus Route H-1/Stop 15/ Dogford Road & Woodend Road, Hanover, NH, USA","Dogford Road & Woodend Road, Hanover, NH, USA",stop 121
+121,"(43.7109294, -72.2146216)",43.7109294,-72.2146216,"Bus Route H-1/Stop 16/ 133 Dogford Rd, Hanover, NH, USA","133 Dogford Rd, Hanover, NH, USA",stop 122
+122,"(43.7096051, -72.2170464)",43.7096051,-72.2170464,"Bus Route H-1/Stop 17/ 16 Dogford Rd, Hanover, NH, USA","16 Dogford Rd, Hanover, NH, USA",stop 123
+123,"(43.7106552, -72.2145958)",43.7106552,-72.2145958,"Bus Route H-1/Stop 18/ Elm Road & Dogford Road, Hanover, NH, USA","Elm Road & Dogford Road, Hanover, NH, USA",stop 124
+124,"(43.7104065, -72.2129162)",43.7104065,-72.2129162,"Bus Route H-1/Stop 19/ 37 Dogford Rd, Hanover, NH, USA","37 Dogford Rd, Hanover, NH, USA",stop 125
+125,"(43.7059469, -72.210911)",43.7059469,-72.210911,"Bus Route H-1/Stop 20/ Dogford Rd &Etna road, Hanover, NH, USA","Dogford Rd &Etna road, Hanover, NH, USA",stop 126
+126,"(43.7028641, -72.21934089999999)",43.7028641,-72.2193409,"Bus Route H-1/Stop 21/ Partridge Rd, Hanover, NH, USA","Partridge Rd, Hanover, NH, USA",stop 127
+127,"(43.7059508, -72.2109079)",43.7059508,-72.2109079,"Bus Route H-1/Stop 22/ 168 Hanover center Rd, Hanover, NH, USA","168 Hanover center Rd, Hanover, NH, USA",stop 128
+128,"(43.686829, -72.197861)",43.686829,-72.197861,"Bus Route H-1/Stop 23/ King Hill, Hanover, NH, USA","King Hill, Hanover, NH, USA",stop 129
+129,"(43.7351485, -72.1881899)",43.7351485,-72.1881899,"Bus Route H-1/Stop 24/ 116 Hanover Ctr Rd, Hanover, NH, USA","116 Hanover Ctr Rd, Hanover, NH, USA",stop 130
+130,"(43.6933745, -72.22017389999999)",43.6933745,-72.2201739,"Bus Route H-1/Stop 25/ Etna Store, Hanover, NH, USA","Etna Store, Hanover, NH, USA",stop 131
+131,"(43.685201, -72.213921)",43.685201,-72.213921,"Bus Route H-1/Stop 26/ Etna Highlands, Hanover, NH, USA","Etna Highlands, Hanover, NH, USA",stop 132
+132,"(43.6945892, -72.22408)",43.6945892,-72.22408,"Bus Route H-1/Stop 27/ 129 Trescott Road, Hanover, NH, USA","129 Trescott Road, Hanover, NH, USA",stop 133
+133,"(43.7059791, -72.2828138)",43.7059791,-72.2828138,"Bus Route H-1/Stop 29/ North Park Street, Hanover, NH, USA","North Park Street, Hanover, NH, USA",stop 134
+134,"(43.7085428, -72.2802191)",43.7085428,-72.2802191,"Bus Route H-1/Stop 30/ Ivy Pointe, Hanover, NH, USA","Ivy Pointe, Hanover, NH, USA",stop 135
+135,"(43.710289, -72.2781349)",43.710289,-72.2781349,"Bus Route H-1/Stop 31/ 11 Lyme Road, Hanover, NH, USA","11 Lyme Road, Hanover, NH, USA",stop 136
+136,"(43.713881, -72.2765354)",43.713881,-72.2765354,"Bus Route H-1/Stop 32/ 29 Lyme Road, Hanover, NH, USA","29 Lyme Road, Hanover, NH, USA",stop 137
+137,"(43.7145492, -72.2762517)",43.7145492,-72.2762517,"Bus Route H-1/Stop 33/ 33 Lyme Road, Hanover, NH, USA","33 Lyme Road, Hanover, NH, USA",stop 138
+138,"(43.6732343, -72.1886737)",43.6732343,-72.1886737,"Bus Route H-2/Stop 0/ birchview terrace, Hanover, NH, USA","birchview terrace, Hanover, NH, USA",stop 139
+139,"(43.6664656, -72.1912104)",43.6664656,-72.1912104,"Bus Route H-2/Stop 1/ 114 Blueberry Hiil, Hanover, NH, USA","114 Blueberry Hiil, Hanover, NH, USA",stop 140
+140,"(43.66700489999999, -72.190957)",43.6670049,-72.190957,"Bus Route H-2/Stop 2/ Blueberry Hill & Juniper Lane, Hanover, NH, USA","Blueberry Hill & Juniper Lane, Hanover, NH, USA",stop 141
+141,"(43.6676519, -72.198047)",43.6676519,-72.198047,"Bus Route H-2/Stop 3/ Ladd road & westview Road, Hanover, NH, USA","Ladd road & westview Road, Hanover, NH, USA",stop 142
+142,"(43.6693846, -72.2016926)",43.6693846,-72.2016926,"Bus Route H-2/Stop 4/ Laurel Street & Laramie Road, Hanover, NH, USA","Laurel Street & Laramie Road, Hanover, NH, USA",stop 143
+143,"(43.686437, -72.195207)",43.686437,-72.195207,"Bus Route H-2/Stop 5/ Laramie Road & King Road, Hanover, NH, USA","Laramie Road & King Road, Hanover, NH, USA",stop 144
+144,"(43.6867607, -72.1963945)",43.6867607,-72.1963945,"Bus Route H-2/Stop 6/ 78 King Road, Hanover, NH, USA","78 King Road, Hanover, NH, USA",stop 145
+145,"(43.683574, -72.185621)",43.683574,-72.185621,"Bus Route H-2/Stop 7/ King Road & Moody Lane, Hanover, NH, USA","King Road & Moody Lane, Hanover, NH, USA",stop 146
+146,"(43.6925987, -72.18454969999999)",43.6925987,-72.1845497,"Bus Route H-2/Stop 8/ 105 Rudsboro, Hanover, NH, USA","105 Rudsboro, Hanover, NH, USA",stop 147
+147,"(43.7015078, -72.1851342)",43.7015078,-72.1851342,"Bus Route H-2/Stop 9/ 3 mile road & Rudsboro road, Hanover, NH, USA","3 mile road & Rudsboro road, Hanover, NH, USA",stop 148
+148,"(43.7010261, -72.19944749999999)",43.7010261,-72.1994475,"Bus Route H-2/Stop 10/ Rudsboro road & chandler road, Hanover, NH, USA","Rudsboro road & chandler road, Hanover, NH, USA",stop 149
+149,"(43.701085, -72.2012944)",43.701085,-72.2012944,"Bus Route H-2/Stop 11/ 37 Rudsboro road, Hanover, NH, USA","37 Rudsboro road, Hanover, NH, USA",stop 150
+150,"(43.7008669, -72.2028022)",43.7008669,-72.2028022,"Bus Route H-2/Stop 12/ 32 Rudsboro road, Hanover, NH, USA","32 Rudsboro road, Hanover, NH, USA",stop 151
+151,"(43.7071935, -72.2748895)",43.7071935,-72.2748895,"Bus Route H-2/Stop 13/ Verona Avenue & Fairview Avenue, Hanover, NH, USA","Verona Avenue & Fairview Avenue, Hanover, NH, USA",stop 152
+152,"(43.7089971, -72.2739797)",43.7089971,-72.2739797,"Bus Route H-2/Stop 14/ Butternut Lane & Willow Spring Lane, Hanover, NH, USA","Butternut Lane & Willow Spring Lane, Hanover, NH, USA",stop 153
+153,"(43.711053, -72.2705809)",43.711053,-72.2705809,"Bus Route H-2/Stop 15/ Willow Spring Lane & Meadow Lane, Hanover, NH, USA","Willow Spring Lane & Meadow Lane, Hanover, NH, USA",stop 154
+154,"(43.7151509, -72.267445)",43.7151509,-72.267445,"Bus Route H-2/Stop 16/ 34 rip road, Hanover, NH, USA","34 rip road, Hanover, NH, USA",stop 155
+155,"(43.71412, -72.2675683)",43.71412,-72.2675683,"Bus Route H-2/Stop 17/ 30 rip road, Hanover, NH, USA","30 rip road, Hanover, NH, USA",stop 156
+156,"(43.71062389999999, -72.2690679)",43.7106239,-72.2690679,"Bus Route H-7/Stop 0/ Pine Drive & Rip road, Hanover, NH, USA","Pine Drive & Rip road, Hanover, NH, USA",stop 157
+157,"(43.706551, -72.2746069)",43.706551,-72.2746069,"Bus Route H-7/Stop 1/ East Wheelock Street, Verona avenue & valley road, Hanover, NH, USA","East Wheelock Street, Verona avenue & valley road, Hanover, NH, USA",stop 158
+158,"(43.707875, -72.2687639)",43.707875,-72.2687639,"Bus Route H-7/Stop 2/ East Wheelock Street & Haskins road, Hanover, NH, USA","East Wheelock Street & Haskins road, Hanover, NH, USA",stop 159
+159,"(43.7072606, -72.26710369999999)",43.7072606,-72.2671037,"Bus Route H-7/Stop 3/ 3 Low Road, Hanover, NH, USA","3 Low Road, Hanover, NH, USA",stop 160
+160,"(43.70688, -72.26734560000001)",43.70688,-72.2673456,"Bus Route H-7/Stop 4/ 5 Low Road, Hanover, NH, USA","5 Low Road, Hanover, NH, USA",stop 161
+161,"(43.7055555, -72.2672162)",43.7055555,-72.2672162,"Bus Route H-7/Stop 5/ 11 Low Road, Hanover, NH, USA","11 Low Road, Hanover, NH, USA",stop 162
+162,"(43.7013653, -72.2705423)",43.7013653,-72.2705423,"Bus Route H-7/Stop 6/ 31 Low Road, Hanover, NH, USA","31 Low Road, Hanover, NH, USA",stop 163
+163,"(43.704243, -72.26718699999999)",43.704243,-72.267187,"Bus Route H-7/Stop 7/ 18 Low Road, Hanover, NH, USA","18 Low Road, Hanover, NH, USA",stop 164
+164,"(43.704991, -72.2668922)",43.704991,-72.2668922,"Bus Route H-7/Stop 8/ 14 Low Road, Hanover, NH, USA","14 Low Road, Hanover, NH, USA",stop 165
+165,"(43.70548720000001, -72.2709034)",43.7054872,-72.2709034,"Bus Route H-7/Stop 9/ 12 Rayton Road, Hanover, NH, USA","12 Rayton Road, Hanover, NH, USA",stop 166
+166,"(43.7020695, -72.2735641)",43.7020695,-72.2735641,"Bus Route H-7/Stop 10/ 32 Rayton Road, Hanover, NH, USA","32 Rayton Road, Hanover, NH, USA",stop 167
+167,"(43.70124200000001, -72.2759799)",43.701242,-72.2759799,"Bus Route H-7/Stop 11/ Conant Road & Tyler Road, Hanover, NH, USA","Conant Road & Tyler Road, Hanover, NH, USA",stop 168
+168,"(43.7038284, -72.2760672)",43.7038284,-72.2760672,"Bus Route H-7/Stop 12/ Conant Road & Valley Road, Hanover, NH, USA","Conant Road & Valley Road, Hanover, NH, USA",stop 169
+169,"(43.703319, -72.27861000000001)",43.703319,-72.27861,"Bus Route H-7/Stop 13/ valley Road & Tyler Road, Hanover, NH, USA","valley Road & Tyler Road, Hanover, NH, USA",stop 170
+170,"(43.702965, -72.280653)",43.702965,-72.280653,"Bus Route H-7/Stop 15/ valley road & Austin avenue, Hanover, NH, USA","valley road & Austin avenue, Hanover, NH, USA",stop 171
+171,"(43.6966119, -72.282333)",43.6966119,-72.282333,"Bus Route H-7/Stop 16/ woodrow road & barrymore road, Hanover, NH, USA","woodrow road & barrymore road, Hanover, NH, USA",stop 172
+172,"(43.6958577, -72.2799661)",43.6958577,-72.2799661,"Bus Route H-7/Stop 17/ Ridge Road & Lebanon Street, Hanover, NH, USA","Ridge Road & Lebanon Street, Hanover, NH, USA",stop 173
+173,"(43.6953636, -72.2796494)",43.6953636,-72.2796494,"Bus Route H-7/Stop 18/ Crowley terrace & Lebanon street, Hanover, NH, USA","Crowley terrace & Lebanon street, Hanover, NH, USA",stop 174
+174,"(43.69645570000001, -72.280193)",43.6964557,-72.280193,"Bus Route H-7/Stop 19/ Carter Street & O'Leary Avenue, Hanover, NH, USA","Carter Street & O'Leary Avenue, Hanover, NH, USA",stop 175
