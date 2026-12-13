@@ -1,4 +1,4 @@
-# Hegde & Vaze 2026 Transportation Science
+# Hegde & Vaze 2026 | Transportation Science
 
 ## Rural Schol Bus Routing and Scheduling
 
