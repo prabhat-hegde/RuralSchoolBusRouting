@@ -59,7 +59,7 @@ If you use our model formulation or build on it, please cite:
 ```
 
 > [!NOTE]
-> The model formulation in this repository is an earlier version of the model in the paper. It will be updated to the published version once the paper is out.
+> The model formulation in this repository is an earlier version of the model before the paper went through peer review. It will be updated to the published version soon.
 
 ## License
 
