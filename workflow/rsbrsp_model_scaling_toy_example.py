@@ -40,7 +40,7 @@ m, all_stops = create_map_visualization(nodes, stops_considered, schools_conside
 model = generate_SBRSP_instance(model_sets, model_parameters)
 solved_model = run_SBRSP_instance_full_model(
     model,
-    storage_location="../results/toy_results",
+    storage_location="../results",
     log_file_name="logfile_base.txt",
     model_name="model_base.pkl",
 )

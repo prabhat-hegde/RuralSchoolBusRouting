@@ -903,7 +903,7 @@ def run_SBRSP_instance_full_model(
         The Pyomo model instance to be solved.
     storage_location : str or None, optional
         Path to the folder where results will be saved. Defaults to one folder up,
-        then into 'results/toy_results'. The folder will be created if it does not exist.
+        then into 'results'. The folder will be created if it does not exist.
     log_file_name : str, optional
         Name of the log file. Must have a '.txt' extension. Default is 'solve_log.txt'.
     model_name : str, optional
@@ -916,7 +916,7 @@ def run_SBRSP_instance_full_model(
         The solved Pyomo model instance.
     """
     if storage_location is None:
-        # Go one folder up, then into 'results/toy_results'
+        # Go one folder up, then into 'results'
         storage_location = os.path.join("..", "results", "toy_results")
     # Ensure the directory exists
     os.makedirs(storage_location, exist_ok=True)

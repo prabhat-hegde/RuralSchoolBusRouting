@@ -47,7 +47,7 @@ To visualize bus routes on the road network, obtain a free API key from [openrou
 If you have any problems following these instructions, please contact [Prabhat.Hegde@princeton.edu](mailto:Prabhat.Hegde@princeton.edu).
 
 > [!NOTE]
-> The files `logfile_base.txt` and `model_base.pkl` in `results/toy_results/`
+> The files `logfile_base.txt` and `model_base.pkl` in `results/`
 > correspond to the original formulation prior to peer review.
 > Running the notebook for the published formulation generates
 > `logfile_published.txt` and `model_published.pkl`, respectively.
