@@ -31,16 +31,18 @@ Because we cannot share the actual locations of students, in compliance with the
    ```bash
    cd env
    mamba env create -f env.yml
-   mamba activate rsbrsp_test
+   mamba activate schoolbusrouting
    cd ../workflow
    ```
-3. Run the toy example to explore the model formulation:
+3. Run the toy example to explore the published model formulation:
    ```bash
-   python rsbrsp_model_scaling_toy_example.py
+   jupyter notebook rsbrsp_model_scaling_toy_example_published.ipynb
    ```
-   You can add more stops and students to see how the model scales.
+   You can add more stops and students to see how the model scales, provided the corresponding travel times are supplied. The original implementation prior to peer review is also retained in this repository.
 
-The model is solved with [Gurobi](https://www.gurobi.com), which requires a license. Licenses are [free for academic use](https://www.gurobi.com/academia/academic-program-and-licenses/).
+The model is solved with [Gurobi](https://www.gurobi.com) 11.0.3, which requires a license. Licenses are [free for academic use](https://www.gurobi.com/academia/academic-program-and-licenses/).
+
+To visualize bus routes on the road network, obtain a free API key from [openrouteservice](https://account.heigit.org/) and replace `YOUR_OPENROUTESERVICE_API_KEY` in `src/toy_model_plotting_functions.py`. An API key is not required to solve the optimization model.
 
 If you have any problems following these instructions, please contact [Prabhat.Hegde@princeton.edu](mailto:Prabhat.Hegde@princeton.edu).
 

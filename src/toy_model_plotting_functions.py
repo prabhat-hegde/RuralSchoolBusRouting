@@ -13,7 +13,7 @@ from folium.features import DivIcon
 from folium import IFrame
 
 warnings.filterwarnings("ignore")
-routing_key = "5b3ce3597851110001cf62486d07fd6dacd149cebecd0b4192dd0485"
+routing_key = "YOUR_OPENROUTESERVICE_API_KEY"
 
 
 def calculate_route(steps):
