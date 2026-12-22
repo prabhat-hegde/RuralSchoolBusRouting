@@ -57,10 +57,10 @@ If you use our model formulation or build on it, please cite:
   doi     = {10.1287/trsc.2025.0293}
 }
 ```
-
+<!--
 > [!NOTE]
 > The model formulation in this repository is an earlier version of the model before the paper went through peer review. It will be updated to the published version soon.
-
+-->
 ## License
 
 This project is licensed under the [GNU General Public License v3.0](LICENSE).
