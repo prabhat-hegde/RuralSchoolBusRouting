@@ -54,7 +54,7 @@ If you use our model formulation or build on it, please cite:
   author  = {Hegde, Prabhat and Vaze, Vikrant},
   journal = {Transportation Science},
   year    = {2026},
-  doi     = {[TO ADD]}
+  doi     = {10.1287/trsc.2025.0293}
 }
 ```
 
